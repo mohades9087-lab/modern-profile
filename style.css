@@ -1,0 +1,111 @@
+header{color: white; background-color: #333;
+font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+text-shadow: 1px 3px 2px gainsboro;
+box-shadow: 2px 10px 3px gainsboro;
+height: 100px;
+width: 1400px;
+}
+.display{
+    background-color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    padding: 2px;
+}
+.card-s img{max-width: 100px;
+width: 170px;
+border-radius: 50%;
+height: 100px;
+border: 3px solid;
+object-fit: cover;}
+
+.card-s{text-align: center;
+color:black;
+max-width: 350px;
+height: 200px;
+background-color: gray;
+border: 3px solid gray;
+border-radius: 15px;
+margin-top: 100px;
+margin-left: 400px;
+margin-right: 400px;
+margin-bottom: 100px;
+padding: 100px;
+box-shadow: 2px 3px 3px white;
+display: block;
+position: relative;
+z-index: 50;
+}
+
+.icons-s i:hover{
+    color: green;
+
+}
+.card-r img{max-width: 100px;
+width: 170px;
+border-radius: 50%;
+height: 100px;
+border: 3px solid;
+object-fit: cover;}
+
+.card-r{text-align: center;
+color:black;
+max-width: 350px;
+height: 200px;
+background-color: gray;
+border: 3px solid gray;
+border-radius: 15px;
+margin-top: 100px;
+margin-left: 400px;
+margin-right: 400px;
+margin-bottom: 100px;
+padding: 100px;
+box-shadow: 2px 3px 3px white;
+display: block;
+position: relative;
+z-index: 50;
+overflow: auto;
+}
+
+.icons-r i:hover{
+    color: green;
+}
+
+.card-b img{max-width: 100px;
+width: 170px;
+border-radius: 50%;
+height: 100px;
+border: 3px solid;
+object-fit: cover;
+opacity: 0.5;}
+
+.card-b img:hover{opacity: 1;}
+
+.card-b{text-align: center;
+color:black;
+max-width: 350px;
+height: 200px;
+background-color: gray;
+border: 3px solid gray;
+border-radius: 15px;
+margin-top: 100px;
+margin-left: 400px;
+margin-right: 400px;
+margin-bottom: 100px;
+padding: 50px;
+box-shadow: 2px 3px 3px white;
+display: inline-block;
+position: relative;
+z-index: 50;
+overflow: scroll;
+}
+
+.icons-b i:hover{
+    color: green;
+}
+footer{margin: 2px;
+padding: 30px;
+background-color: #333;
+color: white;
+text-align: center;
+}
